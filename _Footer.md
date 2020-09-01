@@ -1,1 +1,1 @@
-[Home](https://github.com/UBC-Solar/Simulation/wiki)
+[<- Home](https://github.com/UBC-Solar/Simulation/wiki)
