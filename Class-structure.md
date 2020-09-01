@@ -11,7 +11,7 @@ The simulation's classes can be broadly divided into two groups: _car classes_ a
 
 The image below shows a high-level view of the simulation's class structure. (NOTE: This will be converted to a UML diagram soon).
 
-> [[images/class_structure_crop.png]]
+> [[images/class_structure_resized.png]]
 
 ## Car classes
 
@@ -35,3 +35,7 @@ With this being said, perhaps the reason for including _base classes_ within the
 ## Putting it all together
 
 These car classes and environment classes brought together within the main `Simulation` class where calculations are performed on NumPy arrays to give a final simulation result. (NOTE: In the future, an optimization layer will be added on top of this.)
+
+The image below shows a high-level view of how the core simulation algorithm works (yes I know it's kinda crappy but I made it in 2 minutes in microsoft paint).
+
+> [[images/simulation_algorithm.png]]
