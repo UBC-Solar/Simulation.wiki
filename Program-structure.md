@@ -1,1 +1,1 @@
-[[blob/master/images/class_structure.png]]
+[[images/class_structure.png]]
