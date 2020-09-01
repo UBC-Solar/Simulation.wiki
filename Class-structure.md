@@ -12,7 +12,7 @@ The simulation's classes can be broadly divided into two groups: _car classes_ a
 The image below shows a high-level view of the simulation's class structure. (NOTE: This will be converted to a UML diagram soon).
 
 ***
-[[images/class_structure_resized.png]]
+[[images/class_structure.png]]
 ***
 
 ## Car classes
