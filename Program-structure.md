@@ -1,4 +1,3 @@
-# Program structure
 
 This page is to help you understand the file structure of the simulation.
 
