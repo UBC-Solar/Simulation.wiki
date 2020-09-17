@@ -12,9 +12,7 @@ When you enter the `Simulation` directory, you should see the following folders:
 - [simulation](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#simulation)
 - [test](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#test)
 
-Click on them to find more information about them.
-
-NOTE: these may not be all the folders you see in the directory, but these are the only ones that currently matter.
+NOTE: these may not be all the folders you see in the directory, but these are the only ones that are important for you to know.
 
 ## data/
 
