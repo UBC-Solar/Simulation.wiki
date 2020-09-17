@@ -6,12 +6,12 @@ This page is to help you understand the file structure of the simulation.
 
 When you enter the `Simulation` directory, you should see the following folders:
 
-- data
-- docs
-- examples
-- scripts
-- simulation
-- test
+- [data](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#data)
+- [docs](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#docs)
+- [examples](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#examples)
+- [scripts](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#scripts)
+- [simulation](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#simulation)
+- [test](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#test)
 
 Click on them to find more information about them.
 
