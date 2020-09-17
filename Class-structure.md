@@ -1,4 +1,3 @@
-# Simulation class structure
 
 The simulation's classes can be broadly divided into two groups: _car classes_ and _environment classes_. 
 
