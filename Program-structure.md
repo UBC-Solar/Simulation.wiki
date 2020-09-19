@@ -38,7 +38,7 @@ Supposed to contain scripts that automate various tasks for us. Have not really 
 
 ## simulation/
 
-This folder contains implementations of all the simulation's classes. A high-level picture of the structure of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-structure#simulation-class-structure).
+This folder contains implementations of all the simulation's classes. A high-level picture of the structure of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-structure#simulation-class-structure). Some more information about the function of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-dictionary).
 
 ## test/
 
