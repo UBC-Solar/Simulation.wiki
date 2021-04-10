@@ -33,18 +33,21 @@ This folder contains Python files that use the classes written in `simulation/` 
 
 It is in that file that we send inputs into the `Simulation` class and receive results. More specifically, we input a speed array and get back a predicted maximum traversable distance. 
 
+## optimization/
+
+Contains a file that describes the different optimization methods that we tried to make work with our model.
+
 ## scripts/
 
 Supposed to contain scripts that automate various tasks for us. Have not really needed that yet though.
 
 ## simulation/
 
-This folder contains implementations of all the simulation's classes. A high-level picture of the structure of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-structure#simulation-class-structure). Some more information about the function of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-dictionary).
+This folder contains implementations of all the simulation classes. A high-level picture of the structure of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-structure#simulation-class-structure). Some more information about the function of these classes can be found [here](https://github.com/UBC-Solar/Simulation/wiki/Class-dictionary).
 
 ## test/
 
-This folder contains all the tests we use to ensure the simulation is running correctly and as expected. As of now, there aren't many tests
-but hopefully, that will change soon. 
+This folder contains all the tests we use to ensure the simulation is running correctly and as expected. As of now, all the tests are broken.
 
 Because we are using pytest to automatically run our tests, the Python file you put your tests in must begin with `test_`. If you would like to write
 tests for your code, look at some of the tests that have already been written for a start.
