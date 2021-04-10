@@ -8,6 +8,7 @@ When you enter the `Simulation` directory, you should see the following folders:
 - [data](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#data)
 - [docs](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#docs)
 - [examples](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#examples)
+- [optimization[(https://github.com/UBC-Solar/Simulation/tree/Program-structure#optimization)
 - [scripts](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#scripts)
 - [simulation](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#simulation)
 - [test](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#test)
