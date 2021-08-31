@@ -30,6 +30,6 @@ With this being said, perhaps the reason for including _base classes_ within the
 
 These car classes and environment classes brought together within the main `Simulation` class where calculations are performed on NumPy arrays to give a final simulation result. (NOTE: In the future, an optimization layer will be added on top of this.)
 
-The image below shows a high-level view of how the core simulation algorithm works (yes I know it's kinda crappy but I made it in 2 minutes in Microsoft paint).
+The image below shows a high-level view of how the core simulation algorithm works.
 
 > [[images/simulation_algorithm.png]]
