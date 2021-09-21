@@ -21,17 +21,17 @@ This folder contains the various files and information the simulation needs to r
 
 These sub-folders contain .npz files (i.e., zipped NumPy arrays) which contain the route data (route coordinates, elevations at route coordinates, etc.) and weather data (wind direction and speed, cloud cover, etc.). These .npz files are read by the simulation when it is run.
 
-The reason these files have been cached is because if we didn't, the simulation would spend a few minutes collecting this data from external APIs (the Google Maps API & OpenWeatherAPI) every time it was run. Since this slow-down is undesirable, we instead call the APIs once, store the data, and then read from the stored files when we need the data.
+The reason these files have been cached is for performance. Otherwise, the simulation would spend a few minutes collecting this data from external APIs (the Google Maps API & OpenWeatherAPI) every time it was run. Since this slow-down is undesirable, we instead call the APIs once, store the data, and then read from the stored files when we need the data.
 
 ## docs/
 
-Supposed to contain the simulation's documentation. Currently nothing inside it.
+Contains some preliminary diagrams for our simulation structure.
 
 ## examples/
 
-This folder contains Python files that use the classes written in `simulation/` to actually calculate a result. Currently, we are mainly working on the `max_distance_from_speed_using_arrays.py` file (yeah I know it's a mouthful).
+This folder contains Python files that use the classes written in `simulation/` to actually calculate a result. Currently, we are mainly working on the `max_distance_from_speed_using_arrays.py` fil.
 
-It is in that file that we send inputs into the `Simulation` class and receive results. More specifically, we input a speed array and get back a predicted maximum traversable distance. 
+It is in that file that we send inputs into the `Simulation` class and receive results. More specifically, we input a speed array and get back a predicted maximum traversable distance. We've also worked to add an optimization layer on top of it to kickstart our race strategy.
 
 ## optimization/
 
@@ -51,3 +51,5 @@ This folder contains all the tests we use to ensure the simulation is running co
 
 Because we are using pytest to automatically run our tests, the Python file you put your tests in must begin with `test_`. If you would like to write
 tests for your code, look at some of the tests that have already been written for a start.
+
+Note: The simulation code has changed a lot in the past year and our test suite has not kept up well. This is something I hope to address sometime down the line.
