@@ -35,7 +35,7 @@ It is in that file that we send inputs into the `Simulation` class and receive r
 
 ## optimization/
 
-Contains a file that describes the different optimization methods that we tried to make work with our model.
+The optimization folder contains [this file](https://github.com/UBC-Solar/Simulation/blob/master/optimization/optimisation_method_testing.py) that was used for testing a series of optimization algorithms. We ended up using this [Bayesian Optimization](https://github.com/fmfn/BayesianOptimization)n library.
 
 ## scripts/
 
