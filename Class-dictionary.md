@@ -44,5 +44,5 @@ NOTE: All of these classes can be found in `Simulation/simulation/`.
   - `state_of_charge`: an array with values indicating the battery's percentage charge at every timestep
   - `solar_irradiances`: an array of solar irradiance values (Global Horizontal Irradiance in W/m^2)
   - `wind_speeds`: an array of wind speeds in the direction opposite to the bearing of the vehicle (m/s)
-  - `gis_route_elevations_at_each_tick`:
+  - `gis_route_elevations_at_each_tick`: an array of elevations the car travels on (m)
   - `cloud_covers`: Currently not in use. See [this issue](https://github.com/UBC-Solar/Simulation/issues/61) for a proposed model for cloud cover.
