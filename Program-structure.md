@@ -3,7 +3,7 @@ This page is to help you understand the file structure of the simulation.
 
 ## Simulation directory
 
-When you enter the `Simulation` directory, you should see the following folders:
+When you enter the `Simulation` directory, you should see the following folders and files:
 
 - [data](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#data)
 - [docs](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#docs)
