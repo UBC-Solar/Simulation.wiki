@@ -1,4 +1,6 @@
-# ASC 2022
+# Route and Regs
+
+## ASC 2022
 
 #### REGS
 * [ASC 2022 Regs Release B](https://www.americansolarchallenge.org/ASC/wp-content/uploads/2022/03/ASC2022-Regs-EXTERNAL-RELEASE-B.pdf)
@@ -7,7 +9,7 @@
 * [ASC 2022 Event Schedule](https://www.americansolarchallenge.org/the-competition/2022-american-solar-challenge/)
 * [FSGP 2022 Track Map](http://heartlandmotorsports.us/facility/)   
 
-# ASC 2021
+## ASC 2021
 * [Results](https://www.americansolarchallenge.org/the-competition/2021-american-solar-challenge/)
 
 #### Route
