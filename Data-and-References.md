@@ -1,4 +1,4 @@
-# Route and Regs
+# Route, Regulations, and Results
 
 ## ASC 2022
 
