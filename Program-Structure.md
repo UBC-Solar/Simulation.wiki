@@ -7,8 +7,6 @@ When you enter the `Simulation` directory, you should see the following folders 
 - [data](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#data)
 - [docs](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#docs)
 - [examples](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#examples)
-- [optimization](https://github.com/UBC-Solar/Simulation/tree/Program-structure#optimization)
-- [scripts](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#scripts)
 - [simulation](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#simulation)
 - [test](https://github.com/UBC-Solar/Simulation/wiki/Program-structure#test)
 
@@ -18,9 +16,9 @@ NOTE: these may not be all the folders you see in the directory, but these are t
 
 This folder contains the various files and information the simulation needs to run. Currently, the most important pieces of data are inside the `route` and `weather` sub-folders. 
 
-These sub-folders contain .npz files (i.e., zipped NumPy arrays) which contain the route data (route coordinates, elevations at route coordinates, etc.) and weather data (wind direction and speed, cloud cover, etc.). These .npz files are read by the simulation when it is run.
+These sub-folders contain `.npz` files (i.e., zipped NumPy arrays) which contain the route data (route coordinates, elevations at route coordinates, etc.) and weather data (wind direction and speed, cloud cover, etc.). These `.npz` files are read by the simulation when it is run.
 
-The reason these files have been cached is for performance. Otherwise, the simulation would spend a few minutes collecting this data from external APIs (the Google Maps API & OpenWeatherAPI) every time it was run. Since this slow-down is undesirable, we instead call the APIs once, store the data, and then read from the stored files when we need the data.
+The reason these files have been cached is for performance. Otherwise, the simulation would spend time collecting this data from external APIs (Google Maps API & OpenWeatherAPI) every time it was run. Since we want this to be fast, we instead call the APIs once, store the data, and then read from the stored files when we need the data.
 
 ## docs/
 
@@ -32,7 +30,11 @@ This folder contains Python files that use the classes written in `simulation/` 
 
 ### `examples/max_distance_from_speed_using_arrays.py`
 
-Here, we input a speed array and get back a predicted maximum traversable distance. We've also worked to add an optimization layer on top of it to kickstart our race strategy. This should be used to model and optimize FSGP. But, maximal distance for ASC can also be retrieved.
+Here, we input a speed array and get back a predicted maximum traversable distance. We've also worked to add an optimization layer on top of it to kickstart our race strategy. This should be used to model and optimize FSGP. But, a distance model for ASC can also be calculated.
+
+### `examples/fastest_time_given_distance.py`
+
+Here, this file optimizes the speeds to complete a route in the shortest time possible. This should be used to model and optimize ASC and ASC only! The behaviour for FSGP is not really tested.
 
 ## simulation/
 
