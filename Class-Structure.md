@@ -8,7 +8,7 @@ The image below shows a high-level view of the simulation's class structure. (NO
 
 > [[images/class_structure_resized.png]]
 
-## Car classes
+## Car Classes
 
 The car classes can be divided into three groups which are shown in the image above.
 
@@ -20,7 +20,7 @@ The car classes can be divided into three groups which are shown in the image ab
 
 With this being said, perhaps the reason for including _base classes_ within the simulation structure becomes clear. Essentially, the base classes allow us to switch out different components fairly easily. Imagine you wanted to simulate a new solar car that had a different battery pack with different characteristics than `BasicBattery`. All you would have to do is write a new class named `NewBattery` that inherits from the `BaseBattery` class (because `BaseBattery` models **any** battery). Since most of the generic behavior of a battery is already implemented by `BaseBattery`, you can focus on programming the specific behavior of your new battery pack.
 
-## Environment classes
+## Environment Classes
 
 - The red rectangle in the image contains the simulation's _environment classes_. These classes represent external factors that affect the functioning of the car. Currently, these include the `GIS` (geographic information system), `WeatherForecast`, and `SolarCalculations` classes.
 
